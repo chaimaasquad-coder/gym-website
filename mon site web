@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>GYMORA</title>
+</head>
+
+<body>
+<header>
+  <h1> GYMORA</h1>
+<p>WELCOME TO GYMORA</p>
+
+<hr>
+
+<!-- 3 CHOIX -->
+<button> Food</button>
+<button>Clothes</button>
+<button> Fitness</button>
+
+</header>
+
+<hr>
+<!-- FOOD -->
+<div>
+  <h2>Food</h2>
+  <p>Chicken </p>
+  <img src="https://i.pinimg.com/736x/d7/e1/b3/d7e1b34aeb69ffc42b0b3016eee63723.jpg" width="190">
+  <video width="300" controls>
+  <source src="https://youtu.be/9tCCoThhL4o?si=4jel1pC9hdZwfjmD" type="video/mp4">
+</video>
+  <p>Eggs </p>
+  <p>Fruits </p>
+</div>
+
+<!-- CLOTHES -->
+<div>
+  <h2>Clothes</h2>
+  <div>
+    <p>Workout Set - 300 DH</p>
+        <img src="https://i.pinimg.com/1200x/ce/a0/3b/cea03b04a427a5030fc0133c52d141f3.jpg" width=190">
+        <p>T-legging- 150 DH</p>
+        <img src="https://i.pinimg.com/1200x/5b/26/7b/5b267bbcac4957156fb02fc7bca5a0cd.jpg" width="190">
+        <p>Jacket fit body-170dh</p>
+        <img src="https://i.pinimg.com/736x/22/7e/f3/227ef36fa76086e951c4e58583f08b53.jpg" width="190">
+    </div>
+  
+
+
+</div>
+
+<!-- FITNESS -->
+<div>
+  <h2>Fitness</h2>
+  <p>Drink water </p>
+  <p>Train regularly </p>
+  <iframe width="400" height="250"
+src="https://www.youtube.com/watch?v=F3hc7lN2S6k&pp=0gcJCdsKAYcqIYzv"
+frameborder="0" allowfullscreen>
+</iframe>
+</div>
+
+</body>
+</html>
